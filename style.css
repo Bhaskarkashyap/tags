@@ -1,0 +1,33 @@
+.tag-container {
+  width: 400px;
+  font-family: sans-serif;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.tag {
+  border: 1px solid #007bff;
+  padding: 5px 10px;
+  border-radius: 15px;
+  background: #f0f8ff;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.tag button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+input {
+  padding: 8px;
+  margin-right: 5px;
+}
